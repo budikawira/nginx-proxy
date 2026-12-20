@@ -1,0 +1,9 @@
+# Runtime state: certificates, ACME challenges, account keys
+data/
+# Local secrets
+.env
+# Site configs are generated per-host by proxysite.py.
+# Remove the next two lines if you want to version them in git.
+conf.d/*.conf
+!conf.d/00-default.conf
+__pycache__/
